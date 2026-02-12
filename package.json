@@ -1,0 +1,85 @@
+{
+  "name": "@uecsio/pages-api",
+  "version": "2.3.2",
+  "description": "A reusable NestJS API Pages module for content management",
+  "keywords": [
+    "nestjs",
+    "pages",
+    "cms",
+    "content-management",
+    "typeorm",
+    "crud"
+  ],
+  "author": "Dmytro Morozov <morosovdmitry@gmail.com>",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/**/*"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:cov": "jest --coverage",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "prepublishOnly": "npm run build",
+    "clean": "rimraf dist"
+  },
+  "peerDependencies": {
+    "@nestjs/common": "^11.0.0",
+    "@nestjs/core": "^11.0.0",
+    "@nestjs/typeorm": "^11.0.0",
+    "typeorm": "^0.3.0",
+    "class-validator": "^0.14.0",
+    "class-transformer": "^0.5.1",
+    "@uecsio/nestjs-crud-module": "^1.2.0",
+    "@nestjs/swagger": "^11.0.0",
+    "@nestjs/mapped-types": "^2.1.0"
+  },
+  "devDependencies": {
+    "@nestjs/common": "^11.0.0",
+    "@nestjs/core": "^11.0.0",
+    "@nestjs/testing": "^11.0.0",
+    "@nestjs/typeorm": "^11.0.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.0.0",
+    "jest": "^30.0.0",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.7.3",
+    "typeorm": "^0.3.26",
+    "class-validator": "^0.14.2",
+    "class-transformer": "^0.5.1",
+    "@uecsio/nestjs-crud-module": "^1.2.1",
+    "@nestjs/swagger": "^11.0.0",
+    "@nestjs/mapped-types": "^2.1.0",
+    "rimraf": "^5.0.0"
+  },
+  "jest": {
+    "moduleFileExtensions": [
+      "js",
+      "json",
+      "ts"
+    ],
+    "rootDir": "src",
+    "testRegex": ".*\\.spec\\.ts$",
+    "transform": {
+      "^.+\\.(t|j)s$": "ts-jest"
+    },
+    "collectCoverageFrom": [
+      "**/*.(t|j)s"
+    ],
+    "coverageDirectory": "../coverage",
+    "testEnvironment": "node"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/uecsio/pages-api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/uecsio/pages-api/issues"
+  },
+  "homepage": "https://github.com/uecsio/pages-api#readme"
+}
